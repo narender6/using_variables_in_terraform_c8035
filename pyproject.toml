@@ -1,0 +1,10 @@
+[build-system]
+requires=['setuptools']
+build-backend='setuptools.build_meta'
+[project]
+name='using_variables_in_terraform_c8035'
+version='0.1.0'
+py-modules=['using_variables_in_terraform_c8035']
+dependencies=[]
+[tool.setuptools]
+py-modules=['using_variables_in_terraform_c8035']
